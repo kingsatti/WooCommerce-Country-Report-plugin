@@ -13,7 +13,7 @@
   color: #333;
 }
 
-table {
+.report-container table {
   border-collapse: collapse;
   width: 100%;
   background: #fff;
@@ -22,31 +22,31 @@ table {
   overflow: hidden;
 }
 
-th, td {
+.report-container th, .report-container td {
   border: 1px solid #e3e3e3;
   padding: 10px 12px;
 }
 
-th {
+.report-container th {
   background-color: #f5f5f5;
   color: #333;
   font-weight: 600;
   text-align: left;
 }
 
-td {
+.report-container td {
   color: #333;
 }
 
-tr:nth-child(even) {
+.report-container tr:nth-child(even) {
   background-color: #fafafa;
 }
 
-td.num, th.num {
+.report-container td.num, .report-container th.num {
   text-align: right;
 }
 
-tfoot td {
+.report-container tfoot td {
   font-weight: 600;
   background-color: #f0f0f0;
 }
@@ -65,7 +65,6 @@ $args = array(
   'date_created' => $monthsStart.'-01...'.$monthsEnd,
   'status' => array('wc-completed','wc-processing'),
   'limit' => -1,
-  'orderby' => 'billing_country',
   'order' => 'ASC'
 );
 $orders = wc_get_orders($args);
