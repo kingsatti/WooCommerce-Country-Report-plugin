@@ -3,7 +3,7 @@
   Plugin Name: Qaisar Satti Dashboard Country
   Description: Qaisar Satti Dashboard Country
   Author: Qaisar Satti
-  Version: 1.0.1
+  Version: 1.0.2
   Author URI: https://store.qaisarsatti.com/
 */
 

@@ -4,6 +4,9 @@ https://store.qaisarsatti.com/download/free-woocommerce-country-report-plugin/
 
 ## Changelog
 
+**1.0.2**
+- Released under the MIT license. Added a LICENSE file.
+
 **1.0.1**
 - Only administrators and shop managers see the report; other dashboard users no longer see your sales.
 - The report's table styles no longer change other dashboard tables.
